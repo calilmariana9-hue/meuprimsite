@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Hogwarts Gestão</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="pagina-login">
+
+    <main class="login-container">
+        <section class="login-card">
+            <img class="login-logo" src="assets/logo.svg" alt="Brasão Hogwarts Gestão">
+
+            <h1>Hogwarts Gestão</h1>
+            <p>Acesse a administração da loja de artigos mágicos.</p>
+
+            <form action="pages/dashboard.html">
+                <div class="campo">
+                    <label for="email">E-mail bruxo</label>
+                    <br>
+                    <input type="email" id="email" name="email" placeholder="bruxo@corujas.com" required>
+                    <br>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+            
+                   
+                    <input type="password" id="senha" name="senha" placeholder="Digite sua senha mágica" required>
+                
+                </div>
+
+                <button class="botao botao-principal" type="submit">Entrar</button>
+            </form>
+
+            <a class="link-ajuda" href="#ajuda">Precisa de ajuda para acessar?</a>
+            <p id="ajuda" class="nota-login"> Acesso demonstrativo • Hogwarts Gestão </p>
+        </section>
+    </main>
+
+</body>
+
+</html>

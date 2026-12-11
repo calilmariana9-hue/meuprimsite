@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruxos Hogwarts Gestão</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <header class="topo">
+        <a class="marca" href="dashboard.html"><img src="../assets/logo.svg" alt="Brasão Hogwarts Gestão"><span>Hogwarts Gestão</span></a>
+        <div class="usuario"><span>Olá, bruxo(a)</span><a href="../index.html">Sair</a></div>
+    </header>
+
+    <div class="layout">
+        <aside class="menu-lateral">
+            <nav>
+                <a href="dashboard.html">Salão Principal</a>
+                <a class="ativo" href="clientes.html">Bruxos</a>
+                <a href="produtos.html">Artigos mágicos</a>
+                <a href="estoque.html">Inventário</a>
+                <a href="financeiro.html">Gringotes</a>
+            </nav>
+        </aside>
+
+        <main class="conteudo">
+            <div class="titulo-pagina">
+                <div><h1>Bruxos</h1><p>Cadastro de alunos, professores e visitantes da comunidade bruxa.</p></div>
+            </div>
+
+            <section class="card formulario-card">
+                <h2>Novo bruxo</h2>
+
+                <form class="formulario-grade">
+                    <div class="campo campo-duplo">
+                        <label for="nome">Nome completo</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite o nome" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="documento">Registro no Ministério da Magia</label>
+                        <input type="text" id="documento" name="documento" placeholder="Digite o documento">
+                    </div>
+
+                    <div class="campo">
+                        <label for="animal">Animal</label>
+                        <input type="text" id="animal" name="animal" placeholder="Digite o animal">
+                    </div>
+
+                    
+
+                    <div class="campo campo-duplo">
+                        <label for="email">E-mail mágico</label>
+                        <input type="email" id="email" name="email" placeholder="cliente@email.com">
+                    </div>
+
+                    <!-- CAMPO EXTRA: retire o comentário para incluir endereço.
+                    <div class="campo campo-duplo">
+                        <label for="endereco">Endereço / residência</label>
+                        <input type="text" id="endereco" name="endereco" placeholder="Rua, número e bairro">
+                    </div>
+                    -->
+
+                    <div class="acoes-formulario campo-duplo">
+                        <button class="botao botao-principal" type="submit">Salvar cliente</button>
+                        <button class="botao botao-secundario" type="reset">Limpar</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="card tabela-card">
+                <div class="cabecalho-secao">
+                    <h2>Bruxos cadastrados</h2>
+                    <input class="pesquisa" type="search" placeholder="Pesquisar cliente">
+                </div>
+
+                <div class="tabela-responsiva">
+                    <table>
+                        <thead><tr><th>Nome</th><th>Animal</th><th>E-mail mágico</th><th>Status</th></tr></thead>
+                        <tbody>
+                            <tr><td>Hermione Granger</td><td>Animal: Gato Alaranjado</td><td>hermione@hogwarts.magic</td><td><span class="status ativo-status">Ativo</span></td></tr>
+                            <tr><td>Harry Potter</td><td>Animal: Coruja Branca</td><td>harry@hogwarts.magic</td><td><span class="status ativo-status">Ativo</span></td></tr>
+                            <tr><td>Rony Weasley</td><td>Animal: Coruja Marrom </td><td>rony@hogwarts.magic</td><td><span class="status inativo-status">Inativo</span></td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
